@@ -29,3 +29,7 @@ Don't worry! Your previous votes have been saved. When you go back, you should r
 ### What if I want to go back to a previous entry?
 
 Unfortunately, you cannot. All votes are final.
+
+### None of these questions are right
+
+Contact James Schloss (jrs.schloss@gmail.com)
