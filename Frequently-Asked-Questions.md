@@ -4,15 +4,15 @@ This is likely because the servers are a bit overloaded. There were a lot of app
 
 ### Gavel is giving me an error message
 
-If this happens, please contact James Schloss (jrs.schloss@gmail.com) immediately
+If this happens, please contact Dr. James Schloss (jrs.schloss@gmail.com) immediately
 
 ### I lost my link
 
-Please contact James Schloss (jrs.schloss@gmail.com) to get a new one
+Please contact Dr. James Schloss (jrs.schloss@gmail.com) to get a new one
 
 ### There was an inappropriate link (either in content or formatting)
 
-Please contact James Schloss (jrs.schloss@gmail.com) immediately
+Please contact Dr. James Schloss (jrs.schloss@gmail.com) immediately
 
 ### The entry I have chosen does not seem to continue on to later rounds
 
@@ -24,12 +24,16 @@ We tried to make the feedback form auto-fill with the correct link, but if it do
 
 ### What happens if I need to go back on the SoME1 Specific Feedback form?
 
-Don't worry! Your previous votes have been saved. When you go back, you should resume judging the entries you were looking at before! If not, please contact James Schloss (jrs.schloss@gmail.com)
+Don't worry! Your previous votes have been saved. When you go back, you should resume judging the entries you were looking at before! If not, please contact Dr. James Schloss (jrs.schloss@gmail.com)
 
 ### What if I want to go back to a previous entry?
 
 Unfortunately, you cannot. All votes are final.
 
+### I haven't gotten my e-mail yet
+
+Sometimes the e-mail server gets congested. Please wait until at least Saturday. If you still don't receive an e-mail, please contact Dr. James Schloss at jrs.schloss@gmail.com
+
 ### None of these questions are right
 
-Contact James Schloss (jrs.schloss@gmail.com)
+Contact Dr. James Schloss (jrs.schloss@gmail.com)
