@@ -1,1 +1,1 @@
-Welcome to the gavel wiki!
+Welcome to the gavel wiki for the Summer of Math Exposition, please click on the Frequently Asked Questions toolbar on the right
