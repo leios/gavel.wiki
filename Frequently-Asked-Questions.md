@@ -4,15 +4,19 @@ This is likely because the servers are a bit overloaded. There were a lot of app
 
 ### Gavel is giving me an error message
 
-If this happens, please contact Dr. James Schloss (jrs.schloss@gmail.com) immediately
+If this happens, when clicking a link it could be that the link was not formatted properly (no `https://`). If this is the case, please paste the contents of the link into your browser.
 
-### I lost my link
+Otherwise, please contact Dr. James Schloss (jrs.schloss@gmail.com) immediately
+
+### I lost my link for entry into Gavel.
 
 Please contact Dr. James Schloss (jrs.schloss@gmail.com) to get a new one
 
 ### There was an inappropriate link (either in content or formatting)
 
-Please contact Dr. James Schloss (jrs.schloss@gmail.com) immediately
+There is a known error where inappropriately formatted links (ones without an `https://` in front) will not be clickable. We are aware of ~10 entries like this and will manually review them. If you see one, please copy the link and paste it into your browser.
+
+Otherwise, please contact Dr. James Schloss (jrs.schloss@gmail.com) immediately
 
 ### The entry I have chosen does not seem to continue on to later rounds
 
