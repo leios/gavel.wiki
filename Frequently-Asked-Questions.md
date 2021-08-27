@@ -38,6 +38,10 @@ Sometimes the e-mail server gets congested. Please wait until at least Saturday.
 
 The links we have provided for you can be used as often as you want and will always bring you back to the vote you are expected to cast next, so you don't need to keep the website up at all times to do the voting!
 
+### Can I do more than 5 reviews?
+
+Yup! We just asked for 5 to make sure we covered everyone more than once, but feel free to look at as many projects as you want! Part of the goal here is to introduce you to new content creators as well!
+
 ### None of these questions are right
 
 Contact Dr. James Schloss (jrs.schloss@gmail.com)
