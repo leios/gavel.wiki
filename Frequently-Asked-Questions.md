@@ -1,3 +1,7 @@
+### Should I open entries in a new tab?
+
+Not necessarily. Gavel will remember where you are, so you can go back to where you were without opening a new tab.
+
 ### My webpage is taking too long to load
 
 This is likely because the servers are a bit overloaded. There were a lot of applicants. Please wait a few hours and try again when fewer people are on. Thanks for your patience!
