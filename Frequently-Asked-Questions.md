@@ -34,6 +34,10 @@ Unfortunately, you cannot. All votes are final.
 
 Sometimes the e-mail server gets congested. Please wait until at least Saturday. If you still don't receive an e-mail, please contact Dr. James Schloss at jrs.schloss@gmail.com
 
+### How do I get back in to Gavel? How many times can I use my link?
+
+The links we have provided for you can be used as often as you want and will always bring you back to the vote you are expected to cast next, so you don't need to keep the website up at all times to do the voting!
+
 ### None of these questions are right
 
 Contact Dr. James Schloss (jrs.schloss@gmail.com)
