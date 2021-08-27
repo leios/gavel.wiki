@@ -46,6 +46,10 @@ Yup! We just asked for 5 to make sure we covered everyone more than once, but fe
 
 Not a problem! This is a contest for math exposition, not math videos. Any form of expression is allowed!
 
+### What about content made before this summer?
+
+If the content was made before April, it cannot count for this competition and should be disqualified. Please contact Dr. James Schloss (jrs.schloss@gmail.com) for this.
+
 ### None of these questions are right
 
 Contact Dr. James Schloss (jrs.schloss@gmail.com)
