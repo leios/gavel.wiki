@@ -42,6 +42,10 @@ The links we have provided for you can be used as often as you want and will alw
 
 Yup! We just asked for 5 to make sure we covered everyone more than once, but feel free to look at as many projects as you want! Part of the goal here is to introduce you to new content creators as well!
 
+### I found a non-video entry
+
+Not a problem! This is a contest for math exposition, not math videos. Any form of expression is allowed!
+
 ### None of these questions are right
 
 Contact Dr. James Schloss (jrs.schloss@gmail.com)
