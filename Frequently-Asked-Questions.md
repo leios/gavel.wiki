@@ -58,6 +58,10 @@ Not a problem! This is a contest for math exposition, not math videos. Any form 
 
 If the content was made before April, it cannot count for this competition and should be disqualified. Please contact Dr. James Schloss (jrs.schloss@gmail.com) for this.
 
+### What if an entry costs money?
+
+If an entry costs money to see, don't pay it if you don't want to! If there is no free version available (say in a pdf format), then contact Dr. James Schlos at jrs.schloss@gmail.com
+
 ### None of these questions are right
 
 Contact Dr. James Schloss (jrs.schloss@gmail.com)
